@@ -1,4 +1,5 @@
 pub mod ansible;
+pub mod apt;
 pub mod bootlog;
 pub mod botnet;
 pub mod bruteforce;
@@ -38,6 +39,7 @@ pub static ALL_MODULES: LazyLock<BTreeMap<&'static str, Box<dyn Module + Send + 
         let mut all_modules: BTreeMap<&'static str, Box<dyn Module + Send + 'static>> =
             BTreeMap::new();
         all_modules.insert("ansible", Box::new(ansible::Ansible));
+        all_modules.insert("apt", Box::new(apt::Apt));
         all_modules.insert("bootlog", Box::new(bootlog::Bootlog));
         all_modules.insert("botnet", Box::new(botnet::Botnet));
         all_modules.insert("bruteforce", Box::new(bruteforce::Bruteforce));
