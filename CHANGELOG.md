@@ -8,6 +8,7 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 <!-- next-header -->
 
 ## [Unreleased] - ReleaseDate
+- Add apt module
 
 ## [1.6.0] - 2026-10-01
 - Fix getting stuck in rkhunter module [#704](https://github.com/svenstaro/genact/issues/704)
