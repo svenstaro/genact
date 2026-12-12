@@ -1,5 +1,6 @@
 use std::sync::LazyLock;
 
+static APT_PACKAGES: &str = include_str!("../data/apt_packages.txt");
 static BOOTLOG: &str = include_str!("../data/bootlog.txt");
 static CFILES: &str = include_str!("../data/cfiles.txt");
 static PACKAGES: &str = include_str!("../data/packages.txt");
@@ -23,6 +24,8 @@ static CSS_PROPERTIES: &str = include_str!("../data/css_properties.txt");
 static WEB_APIS: &str = include_str!("../data/web_apis.txt");
 static WPT_CATEGORIES: &str = include_str!("../data/wpt_categories.txt");
 
+pub static APT_PACKAGES_LIST: LazyLock<Vec<&'static str>> =
+    LazyLock::new(|| APT_PACKAGES.lines().collect());
 pub static BOOTLOG_LIST: LazyLock<Vec<&'static str>> = LazyLock::new(|| BOOTLOG.lines().collect());
 pub static CFILES_LIST: LazyLock<Vec<&'static str>> = LazyLock::new(|| CFILES.lines().collect());
 pub static PACKAGES_LIST: LazyLock<Vec<&'static str>> =
