@@ -1,0 +1,220 @@
+for sys/socket.h
+for uchar.h
+for sys/endian.h
+for sys/vfs.h
+for threads.h
+for OS.h
+for grp.h
+for wctype.h
+for obstack.h
+for malloc.h
+for stdcountof.h
+for sys/uio.h
+for utime.h
+for linux/falloc.h
+for sys/mtio.h
+for vfork.h
+for lstat
+for mbrtowc
+for chown
+for posix_fadvise
+for symlink
+for fpurge
+for fstatfs
+for utmpxname
+for isblank
+for mbrlen
+for getgrouplist
+for strftime_z
+for pselect
+for renameat
+for geteuid
+for settimeofday
+for siginterrupt
+for strtoimax
+for unlinkat
+for wcwidth
+for setrlimit
+for mquery
+for nl_langinfo
+for endpwent
+for vmsplice
+for getgrgid_nomembers
+for vfork
+whether the preprocessor supports include_next
+whether wint_t is large enough
+whether uselocale works
+for mbstate_t
+for mbrtoc32
+whether c32rtomb works as well as wcrtomb
+whether // is distinct from /
+for working chown
+whether to enable CRC slice-by-8 algorithm
+if environ is properly declared
+for error_at_line
+whether ctype.h defines __header_inline
+for working fcntl.h
+for library containing getfilecon_raw
+whether fopen recognizes a trailing slash
+whether stdin defaults to large file offsets
+whether fseeko is declared
+whether ftello is declared
+for O_CLOEXEC
+for struct sockaddr_storage
+for getservbyname
+whether getcwd (NULL, 0) allocates memory for result
+whether getdtablesize is declared
+whether POSIX threads API is available
+for fake locale system (OpenBSD, Android)
+whether endutent is declared
+for struct utmp.ut_name
+for struct utmp.ut_pid
+for struct utmpx.ut_id
+for struct utmpx.ut_exit
+for struct utmpx.ut_exit.e_termination
+for sysctl
+for working GNU getopt function
+for struct timeval
+for ELF binary format
+for off_t
+whether stdint.h conforms to C99
+whether INT64_MAX == LONG_MAX
+for towlower
+whether langinfo.h defines CODESET
+for good max_align_t
+whether <stddef.h> is idempotent
+for LC_MESSAGES
+whether HUGE_VAL works
+whether mbrtowc stores incomplete characters
+whether memchr works
+whether memmem works
+whether time_t is signed
+for obstacks that work with any size object
+whether posix_spawn is declared
+whether posix_spawnattr_setschedpolicy is supported
+whether printf supports size specifiers as in C99
+whether printf supports infinite 'long double' arguments
+whether printf supports the 'ls' directive
+whether printf supports grouping on integers with a precision
+whether printf supports the alternative flag with a zero precision
+whether snprintf truncates the result as in C99
+for intmax_t
+for pthread_spinlock_t
+for PTHREAD_MUTEX_ROBUST
+whether realloc should abort upon undefined behaviour
+whether setenv is declared
+for sighandler_t
+whether vsnprintf respects a zero size as in C99
+whether stdckdint.h can be included in C
+whether putw is declared
+whether MB_CUR_MAX is correct
+for strerror_r
+whether strerrorname_np works
+whether strsignal is declared
+whether strtoumax is declared
+for struct winsize in <sys/ioctl.h>
+whether clearerr_unlocked is declared
+whether fgets_unlocked is declared
+whether fread_unlocked is declared
+whether putc_unlocked is declared
+whether wcsdup is declared
+whether frexpl is declared
+whether setstate is declared
+for argz.h
+whether to enable assertions
+for __builtin_expect
+whether c32rtomb return value is correct
+whether this system supports file names of any length
+for clock_settime
+for dirfd
+whether dup2 works
+for fchownat
+for fdatasync
+for flexible array member
+whether fopen supports the mode character 'x'
+for __fpurge
+whether free is known to preserve errno
+for no AT_EMPTY_PATH or fstatat with null file
+for two-argument statfs with statfs.f_frsize member
+for strtof
+for fts_open
+whether getaddrinfo supports AI_NUMERICHOST and AI_NUMERICSERV
+for struct sockaddr.sa_len
+for struct addrinfo
+for working getdelim function
+whether getgroups handles negative values
+whether CLOCK_MONOTONIC or CLOCK_REALTIME is defined
+for sys/loadavg.h
+for freelocale
+for getprogname
+for getrandom
+for group_member
+whether isinf is declared
+whether isnan(float) works
+whether iswblank is declared
+for lchown
+whether link obeys POSIX
+whether linkat() can link symlinks
+whether pthread_rwlock_rdlock prefers a writer to a reader
+whether mbrtoc32 in the C locale is free of encoding errors
+whether mbsrtowcs works
+for memrchr
+for mkfifo
+whether mkfifoat rejects trailing slashes
+for __mktime_internal
+for struct fsstat.f_fstypename
+for setmntent
+for sys/mkdev.h
+for sys/pstat.h
+for glibc compatible sched_getaffinity
+for bison
+for sys/systemcfg.h
+for sysctlbyname
+whether posix_memalign works for large alignment or zero size
+whether ldexpl() can be used without linking with libm
+whether signature of pselect conforms to POSIX
+whether pthread_mutex_timedlock is declared
+for putenv compatible with GNU and SVID
+for readdir
+whether readlinkat signature is correct
+for working re_compile_pattern
+whether rename honors trailing slash on source
+whether renameat2 works
+whether the assembler supports .ifndef, .endif, and .balign
+whether select supports a 0 argument
+for str2sig
+for SIZE_MAX
+whether struct stat.st_atim is of type struct timespec
+for va_copy
+for working strerror function
+whether strsignal always returns a string
+whether strtoimax works
+whether strtoll works
+for symlinkat
+for dl_iterate_phdr
+whether localtime works even near extrema
+whether timer_settime is declared
+whether unlink of a parent directory fails as it should
+for utime
+for lutimes
+for ptrdiff_t
+whether wcwidth works reasonably in UTF-8 locales
+for wmempcpy
+whether ntohs is declared
+whether perror matches strerror
+for reasonable pthread_rwlock wait queue handling
+for random.h
+whether sleep is declared
+for pthread_atfork
+for useconds_t
+whether geteuid is declared
+whether ttyname is declared
+for ino_t
+for inotify_init
+for struct statvfs.f_fstypename
+for working fork
+for sigsuspend
+for initgroups
+c_line in struct termios
+IEEE 16 bit floating point
+for msgfmt
