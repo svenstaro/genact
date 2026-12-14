@@ -1,0 +1,40 @@
+when the network is offline
+when the API is slow to respond
+when the server returns a 500
+when the session has expired
+after a page reload
+after logging out and back in
+after switching accounts
+on a mobile viewport
+on a tablet
+on a wide screen
+when the window is resized
+when zoomed to 200%
+with JavaScript disabled
+with cookies blocked
+in incognito mode
+when multiple tabs are open
+with a slow connection
+under heavy load
+with an empty data set
+with a large data set
+on the first visit
+for first-time users
+for guest users
+for authenticated users
+with an expired token
+when the cache is cold
+when the cache is warm
+in dark mode
+with reduced motion enabled
+for right-to-left languages
+when the locale is set to German
+when the locale is set to Japanese
+across different time zones
+when the date format is ambiguous
+when the same action is triggered twice
+while an upload is in progress
+when the response is empty
+when the response is malformed
+when the feature flag is disabled
+when the browser language is not English

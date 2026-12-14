@@ -1,0 +1,142 @@
+show an error message
+show a confirmation dialog
+show the empty state
+show a loading indicator
+show a tooltip on hover
+show the password strength meter
+show the correct page title
+display the correct total
+display the user's avatar
+display all available options
+display the results in a grid
+render the fallback image
+render the list in alphabetical order
+render markdown as HTML
+update the URL
+update the cart badge
+update the preview in real time
+persist the selected filters
+persist the theme across reloads
+preserve the scroll position
+preserve the user's input
+preserve leading whitespace
+maintain focus after closing the dialog
+maintain the sort order between pages
+keep the user logged in
+keep the existing query parameters
+keep the sidebar collapsed on mobile
+remember the last selected tab
+remember the preferred language
+trigger the validation on blur
+trigger a page reload
+reject an expired token
+reject empty input
+reject malformed email addresses
+reject passwords that are too short
+accept a valid password reset link
+accept international phone numbers
+accept drag-and-dropped files
+prevent duplicate submissions
+prevent the default context menu
+allow reordering by drag and drop
+allow navigation with the keyboard
+allow multiple files to be selected
+expand the sidebar
+expand collapsed sections by default
+collapse the mobile menu after selecting an item
+redirect to the dashboard
+redirect anonymous users to the login page
+open the details page in a new tab
+open external links in a new window
+close the modal on escape
+close the dropdown when clicking outside
+send the request with the correct headers
+send analytics events once per session
+submit the form on enter
+clear the input after submitting
+clear expired items from the cache
+reset the filters
+reset the zoom level on reload
+highlight the active row
+highlight the search matches
+highlight the changed fields
+enable the submit button once all fields are valid
+disable the submit button while saving
+load the next page on scroll
+load images lazily
+load data from the cache when offline
+reload the list after deleting an item
+sort the results by relevance
+sort the table by the selected column
+filter out unavailable products
+filter the list as the user types
+truncate long titles with an ellipsis
+truncate the error log at 1000 lines
+escape special characters
+escape user-generated HTML
+merge duplicate entries
+merge adjacent events into one
+format the amount as currency
+format dates using the user's locale
+format phone numbers as they are typed
+validate the email address
+validate all required fields
+verify the checksum before installing
+apply the selected theme
+apply the coupon to the order total
+retry the request with backoff
+retry a failed upload three times
+refresh the access token in the background
+refresh the data every 30 seconds
+restore the draft after a reload
+restore the previous state on cancel
+remove the deleted item from the list
+remove expired sessions
+delete the selected row after confirmation
+delete the local cache on logout
+create a new order
+create a snapshot before editing
+save the changes automatically
+save the preferences on change
+store the session in local storage
+store the uploaded file in the browser
+cache the response for five minutes
+cache the avatars between sessions
+handle network errors without crashing
+match the design mockup
+match the expected response schema
+respect the reduced motion preference
+respect the system color scheme
+ignore hidden elements
+ignore stale responses
+include the required headers
+exclude archived items by default
+exclude disabled accounts from the results
+reorder the list by drag and drop
+fetch the first page of results
+fetch fresh data on every visit
+pass the accessibility audit
+pass the query string to the API
+decode the base64 payload
+honor the user's timezone
+honor the cache control header
+sanitize the HTML output
+deduplicate the event list
+round the total to two decimals
+strip whitespace from the input
+encode the query parameters
+parse the response as JSON
+normalize the phone number format
+return consistent results
+support keyboard navigation
+stay on the current page
+remain editable after saving
+fall back to the default avatar
+log the error to the console
+mark the notification as read
+reflect the change immediately
+empty the trash after 30 days
+copy the link to the clipboard
+notify the user about the change
+delay the search until typing stops
+destroy the session on logout
