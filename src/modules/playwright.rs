@@ -29,13 +29,14 @@ impl Module for Playwright {
         let num_files = rng.random_range(4..=10);
         let mut files = Vec::new();
         for feature in PLAYWRIGHT_FEATURES_LIST.sample(&mut rng, num_files) {
+            let column = [2, 4].choose(&mut rng).unwrap() + 1;
             let mut line = rng.random_range(8..=20);
             let mut tests = Vec::new();
             for _ in 0..rng.random_range(1..=8) {
                 let predicate = PLAYWRIGHT_PREDICATES_LIST.choose(&mut rng).unwrap();
                 let condition = PLAYWRIGHT_CONDITIONS_LIST.choose(&mut rng).unwrap();
                 let title = format!(
-                    "tests/{feature}.spec.ts:{line}:3 › {feature} › should {predicate} {condition}"
+                    "tests/{feature}.spec.ts:{line}:{column} › {feature} › should {predicate} {condition}"
                 );
                 tests.push(title);
                 line += rng.random_range(9..=30);
@@ -44,9 +45,8 @@ impl Module for Playwright {
         }
 
         let workers = rng.random_range(2..=8).min(files.len() * projects.len());
-        let mut worker_times: Vec<u64> = (0..workers)
-            .map(|_| rng.random_range(800..=2000))
-            .collect();
+        let mut worker_times: Vec<u64> =
+            (0..workers).map(|_| rng.random_range(800..=2000)).collect();
         let mut results = Vec::new();
         for project in projects {
             for tests in &files {
