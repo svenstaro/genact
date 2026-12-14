@@ -22,6 +22,9 @@ static TERRAFORM_IDS: &str = include_str!("../data/terraform_ids.txt");
 static CSS_PROPERTIES: &str = include_str!("../data/css_properties.txt");
 static WEB_APIS: &str = include_str!("../data/web_apis.txt");
 static WPT_CATEGORIES: &str = include_str!("../data/wpt_categories.txt");
+static PLAYWRIGHT_PREDICATES: &str = include_str!("../data/playwright_predicates.txt");
+static PLAYWRIGHT_CONDITIONS: &str = include_str!("../data/playwright_conditions.txt");
+static PLAYWRIGHT_FEATURES: &str = include_str!("../data/playwright_features.txt");
 
 pub static BOOTLOG_LIST: LazyLock<Vec<&'static str>> = LazyLock::new(|| BOOTLOG.lines().collect());
 pub static CFILES_LIST: LazyLock<Vec<&'static str>> = LazyLock::new(|| CFILES.lines().collect());
@@ -75,6 +78,12 @@ pub static WEB_APIS_LIST: LazyLock<Vec<&'static str>> =
     LazyLock::new(|| WEB_APIS.lines().collect());
 pub static WPT_CATEGORIES_LIST: LazyLock<Vec<&'static str>> =
     LazyLock::new(|| WPT_CATEGORIES.lines().collect());
+pub static PLAYWRIGHT_PREDICATES_LIST: LazyLock<Vec<&'static str>> =
+    LazyLock::new(|| PLAYWRIGHT_PREDICATES.lines().collect());
+pub static PLAYWRIGHT_CONDITIONS_LIST: LazyLock<Vec<&'static str>> =
+    LazyLock::new(|| PLAYWRIGHT_CONDITIONS.lines().collect());
+pub static PLAYWRIGHT_FEATURES_LIST: LazyLock<Vec<&'static str>> =
+    LazyLock::new(|| PLAYWRIGHT_FEATURES.lines().collect());
 
 pub static EXTENSIONS_LIST: &[&str] = &[
     "gif", "mkv", "webm", "mp4", "html", "php", "md", "png", "jpg", "opus", "ogg", "mp3", "flac",

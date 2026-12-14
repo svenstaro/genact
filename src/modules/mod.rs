@@ -13,6 +13,7 @@ pub mod julia;
 pub mod kernel_compile;
 pub mod memdump;
 pub mod mkinitcpio;
+pub mod playwright;
 pub mod rkhunter;
 pub mod simcity;
 pub mod terraform;
@@ -52,6 +53,7 @@ pub static ALL_MODULES: LazyLock<BTreeMap<&'static str, Box<dyn Module + Send + 
         all_modules.insert("kernel_compile", Box::new(kernel_compile::KernelCompile));
         all_modules.insert("memdump", Box::new(memdump::Memdump));
         all_modules.insert("mkinitcpio", Box::new(mkinitcpio::Mkinitcpio));
+        all_modules.insert("playwright", Box::new(playwright::Playwright));
         all_modules.insert("rkhunter", Box::new(rkhunter::RkHunter));
         all_modules.insert("simcity", Box::new(simcity::Simcity));
         all_modules.insert("terraform", Box::new(terraform::Terraform));
