@@ -35,6 +35,9 @@ jobs:
           - os: windows-latest
             target: x86_64-pc-windows-msvc
             cross: false
+          - os: windows-11-arm
+            target: aarch64-pc-windows-msvc
+            cross: false
           - os: macos-latest
             target: x86_64-apple-darwin
             cross: false
@@ -82,7 +85,7 @@ jobs:
           files: target/${{ matrix.target }}/release/genact${{ env.EXE }}
           args: --best --lzma
           strip: false  # We're stripping already in Cargo.toml
-        if: matrix.target != 'wasm32-unknown-unknown' && matrix.target != 'x86_64-unknown-freebsd' && matrix.target != 'x86_64-apple-darwin'
+        if: matrix.target != 'wasm32-unknown-unknown' && matrix.target != 'x86_64-unknown-freebsd' && matrix.target != 'x86_64-apple-darwin' && matrix.target != 'aarch64-pc-windows-msvc'
 
       - name: Upload artifact
         uses: actions/upload-artifact@v7
