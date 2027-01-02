@@ -6,6 +6,9 @@ use crate::modules::ALL_MODULES;
 #[cfg(not(target_arch = "wasm32"))]
 fn parse_speed_factor(s: &str) -> Result<f32, String> {
     let value_as_float = s.parse::<f32>().map_err(|e| e.to_string())?;
+    if !value_as_float.is_finite() {
+        return Err("Speed factor must be a finite number".to_string());
+    }
     if value_as_float < 0.01 {
         return Err("Speed factor must be larger than 0.01".to_string());
     }
@@ -150,5 +153,31 @@ pub fn parse_args() -> AppConfig {
         modules: modules_to_run,
         speed_factor,
         instant_print_lines,
+    }
+}
+
+#[cfg(all(test, not(target_arch = "wasm32")))]
+mod tests {
+    use super::parse_speed_factor;
+
+    #[test]
+    fn speed_factor_accepts_valid_values() {
+        assert_eq!(parse_speed_factor("0.01"), Ok(0.01));
+        assert_eq!(parse_speed_factor("2.5"), Ok(2.5));
+    }
+
+    #[test]
+    fn speed_factor_rejects_too_small_values() {
+        assert!(parse_speed_factor("0.009").is_err());
+        assert!(parse_speed_factor("0").is_err());
+        assert!(parse_speed_factor("-1").is_err());
+    }
+
+    #[test]
+    fn speed_factor_rejects_non_finite_values() {
+        assert!(parse_speed_factor("NaN").is_err());
+        assert!(parse_speed_factor("inf").is_err());
+        assert!(parse_speed_factor("-inf").is_err());
+        assert!(parse_speed_factor("1e39").is_err());
     }
 }
